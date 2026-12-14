@@ -1,0 +1,11 @@
+[package]
+name = "creeper"
+version = "0.1.0-alpha"
+edition = "2024"
+publish = false
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
